@@ -6,11 +6,17 @@ Audio Flamingo 3 is a fully open-source large audio-language model (LALM) by NVI
 awareness of this might cause them to behave differently, which in turn might impact the usefulness of the treatment. 
 
 References: 
+
 [Chakhtouna et al., 2026] Adil Chakhtouna, Sara Sekkate, and Abdellah Adib. Speech emotion recognition: A systematic mega-review of techniques and pipelines. Information Fusion, 131:104161, 2026. 
+
 [Fitzpatrick et al., 2017] Kathleen Kara Fitzpatrick, Alison Darcy, and Molly Vierhile. Delivering cognitive behavior therapy to young adults with symptoms of depression and anxiety using a fully automated conversational agent (woe-bot): A randomized controlled trial. JMIR Ment Health, 4(2):e19, Jun 2017. 
+
 [Goel et al., 2025] Arushi Goel, Sreyan Ghosh, Jaehyeon Kim, Sonal Kumar, Zhifeng Kong, Sang gil Lee, Chao-Han Huck Yang, Ramani Duraiswami, Dinesh Manocha, Rafael Valle, and Bryan Catanzaro. Audio flamingo 3: Advancing audio intelligence with fully open large audio language models, 2025. 
+
 [Hu et al., 2021] Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen. Lora: Low-rank adaptation of large language models, 2021. 
+
 [Livingstone, 2018] Russo Livingstone. The ryerson audio-visual database of emotional speech and song (ravdess): A dynamic, multimodal set of facial and vocal expressions in north american english. PLoS ONE, 13(5):0196391, 2018. 
+
 [Woo et al., 2024] Jieyeon Woo, Kazuhiro Shidara, Catherine Achard, Hiroki Tanaka, Satoshi Nakamura, and Catherine Pelachaud. Adaptive virtual agent: Design and evaluation for real-time human-agent interaction. International Journal of Human-Computer Studies, 190:103321, 2024. 
 
 
